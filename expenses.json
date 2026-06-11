@@ -1,0 +1,36 @@
+[
+    {
+        "title": "Money",
+        "amount": 3000.0,
+        "category": "Food",
+        "date": "2026-06-11"
+    },
+    {
+        "title": "Tea",
+        "amount": 6000.0,
+        "category": "Rejuvinate",
+        "date": "2026-06-11",
+        "mode": "Expensive"
+    },
+    {
+        "title": "Rent",
+        "amount": 8000.0,
+        "category": "Accomodation",
+        "date": "2026-06-11",
+        "mode": "Expensive"
+    },
+    {
+        "title": "Electricity",
+        "amount": 3500.0,
+        "category": "Utilities",
+        "date": "2026-06-11",
+        "mode": "Moderate Expense"
+    },
+    {
+        "title": "maintenance",
+        "amount": 1000.0,
+        "category": "Services",
+        "date": "2026-06-11",
+        "mode": "Affordable"
+    }
+]
